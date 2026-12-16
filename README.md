@@ -10,6 +10,10 @@
 
 > **Status: Pre-alpha.** The repository contains the application foundation: validated settings, structured logging, PostgreSQL and Redis lifecycle management with health checks and graceful shutdown, the full database schema with its first Alembic migration, a polling entry point with a minimal /start handler, and unit/integration tests with CI. The anonymous inbox, random-chat matching, media delivery, moderation workflows, and deployment tooling have not been implemented.
 
+<p align="center">
+  <a href="https://matinshahabadi.ir/projects/whisprlink/"><img src="https://img.shields.io/badge/Portfolio-View%20project-0EA5E9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="View project on Matin Shahabadi's portfolio"></a>
+</p>
+
 ## What is WhisprLink?
 
 WhisprLink is planned as one Telegram bot with two complementary ways to start a conversation:
